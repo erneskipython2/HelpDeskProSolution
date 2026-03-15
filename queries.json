@@ -1,0 +1,176 @@
+[
+    {
+        "query_name": "_correlation_feature_table",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": false
+        }
+    },
+    {
+        "query_name": "_dashboard_kpi_agent_performance",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": false
+        }
+    },
+    {
+        "query_name": "_dashboard_kpi_tickets_over_time",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": false
+        }
+    },
+    {
+        "query_name": "_dashboard_kpi_satisfaction_distribution",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": false
+        }
+    },
+    {
+        "query_name": "q1_ticket_counts_by_agent",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": true,
+            "plot_type": "bar",
+            "x_col": "agent_id",
+            "y_col": "ticket_count",
+            "title": "Total Tickets Handled per Agent",
+            "xlabel": "Agent ID",
+            "ylabel": "Number of Tickets"
+        }
+    },
+    {
+        "query_name": "q2_agents_with_no_tickets",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": false
+        }
+    },
+    {
+        "query_name": "q3_agent_lowest_tickets",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": false
+        }
+    },
+    {
+        "query_name": "q4_customers_low_score",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": false
+        }
+    },
+    {
+        "query_name": "q5_avg_satisfaction_by_agent",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": true,
+            "plot_type": "bar",
+            "x_col": "agent_id",
+            "y_col": "average_score",
+            "title": "Average Satisfaction Score by Agent",
+            "xlabel": "Agent ID",
+            "ylabel": "Average Score"
+        }
+    },
+    {
+        "query_name": "q6_customer_email_for_ticket_104",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": false
+        }
+    },
+    {
+        "query_name": "q7_agent_name_for_ticket_110",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": false
+        }
+    },
+    {
+        "query_name": "q8_customer_ticket_volume",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": true,
+            "plot_type": "bar",
+            "x_col": "name",
+            "y_col": "ticket_count",
+            "title": "Top 10 Customers by Ticket Volume",
+            "xlabel": "Customer Name",
+            "ylabel": "Number of Tickets"
+        }
+    },
+    {
+        "query_name": "q9_resolved_percentage_by_agent",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": true,
+            "plot_type": "bar",
+            "x_col": "agent_id",
+            "y_col": "resolved_percentage",
+            "title": "Percentage of Tickets Resolved by Agent",
+            "xlabel": "Agent ID",
+            "ylabel": "Resolved Percentage (%)"
+        }
+    },
+    {
+        "query_name": "q10_7th_ticket_for_customer_61",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": false
+        }
+    },
+    {
+        "query_name": "q11_agents_above_global_avg",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": false
+        }
+    },
+    {
+        "query_name": "q12_customers_below_global_avg",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": false
+        }
+    },
+    {
+        "query_name": "q13_avg_score_of_last_tickets",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": false
+        }
+    },
+    {
+        "query_name": "q14_agent_33_monthly_resolved",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": true,
+            "plot_type": "bar",
+            "x_col": "month",
+            "y_col": "monthly_count",
+            "title": "Monthly Resolved Tickets for Agent 33",
+            "xlabel": "Month",
+            "ylabel": "Number of Resolved Tickets"
+        }
+    },
+    {
+        "query_name": "q15_avg_score_recent_resolved_tickets",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": false
+        }
+    },
+    {
+        "query_name": "bonus_tickets_by_status",
+        "sql": "",
+        "plot_info": {
+            "generate_plot": true,
+            "plot_type": "pie",
+            "labels_col": "status",
+            "values_col": "ticket_count",
+            "title": "Overall Ticket Distribution by Status"
+        }
+    }
+]
